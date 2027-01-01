@@ -1,5 +1,11 @@
 # House Rules Curling
 
+[![make.fun](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/liaoyang0320-droid/house-rules-curling/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/liaoyang0320-droid/house-rules-curling/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+
+Entry for [Make the best curling game](https://make.fun/bounty/best-curling-game-20261228-2125) on make.fun.
+
 A complete, original curling game that plays offline in a desktop browser
 from static files — no network requests, no dependencies.
 
